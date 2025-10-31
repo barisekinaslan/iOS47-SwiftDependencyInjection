@@ -6,6 +6,10 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		70CA29402E97C6110077B75F /* Swinject in Frameworks */ = {isa = PBXBuildFile; productRef = 70CA293F2E97C6110077B75F /* Swinject */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		70CA29262E97C5B70077B75F /* SwiftDependencyInjection.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwiftDependencyInjection.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -36,6 +40,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				70CA29402E97C6110077B75F /* Swinject in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +83,7 @@
 			);
 			name = SwiftDependencyInjection;
 			packageProductDependencies = (
+				70CA293F2E97C6110077B75F /* Swinject */,
 			);
 			productName = SwiftDependencyInjection;
 			productReference = 70CA29262E97C5B70077B75F /* SwiftDependencyInjection.app */;
@@ -107,6 +113,9 @@
 			);
 			mainGroup = 70CA291D2E97C5B70077B75F;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				70CA293E2E97C6110077B75F /* XCRemoteSwiftPackageReference "Swinject" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 70CA29272E97C5B70077B75F /* Products */;
 			projectDirPath = "";
@@ -345,6 +354,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		70CA293E2E97C6110077B75F /* XCRemoteSwiftPackageReference "Swinject" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Swinject/Swinject.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 2.10.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		70CA293F2E97C6110077B75F /* Swinject */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 70CA293E2E97C6110077B75F /* XCRemoteSwiftPackageReference "Swinject" */;
+			productName = Swinject;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 70CA291E2E97C5B70077B75F /* Project object */;
 }
